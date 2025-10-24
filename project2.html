@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bagian 2</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="bacdrop.css">
+</head>
+
+<body>
+  <main>
+    <div class="memory-card">
+      <div class="row">
+        <selection>
+        <h1 class="paint-order">
+          <di>
+            <span>Coba Di</span>
+            <span>klik</span>
+          </di>
+        </h1>
+      </selection>
+        <div class="photo-box"><img src="tanda.png" style="max-width: 100%; height: auto; display: block; margin: 0 auto;"></div>
+      </div>
+      
+        <button class="button" id="btn1">Show Dialog</button>
+
+        <dialog class="dialog" id="dialog1">
+            <h2>Foto 2016!</h2>
+            <a href="https://photos.app.goo.gl/tCt7j6XzN9uaKtFcA"><!--taro link poto nya di sini-->
+            <img src="poto lama.jpg" alt="poto lama" style="max-width: 25%; height: auto; display: block; margin: 0 auto; border-radius: 20px; box-shadow: 5px 5px 10px #888888;">
+            </a>
+            <p>Ternyata gw masi nyimpen poto lama kaya gini, kalo mau liat lebih banyak coba di klik gambar nya</p>
+        <form method="dialog"><button>Close</button></form>
+        </dialog>
+       <div class="row">
+      <selection>
+        <h1 class="paint-order">
+          <di>
+            <span>Klik Satu</span>
+            <span>Lagi</span>
+          </di>
+        </h1>
+      </selection>
+        <div class="photo-box"><img src="tanda.png" style="max-width: 100%; height: auto; display: block; margin: 0 auto;"></div>
+      </div>
+        <button class="button" id="btn2">Show Dialog</button>
+
+      <dialog class="dialog" id="dialog2">
+              <h2>I am the dialog!</h2>
+              <img src="poto hok.jpg" alt="hok" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+              <p>As of Chrome 122 my backdrop is light purple, because from that version on the <code>::backdrop</code> inherits any inheritable properties–including custom properties–from the <code>dialog</code> element.</p>
+      <form method="dialog"><button>Close</button></form>
+      </dialog>
+      <script src="scrip.js"></script>
+  </main>
+  <div class="kontainer">
+  <p class="p1" id="teks-ketik">jangan lupa traktiran nya ya :)</p>
+  <input type="checkbox" onclick="document.body.classList.toggle('dark')" id="mode-gelap-toggle">
+  </div>
+</body>
+</html>
